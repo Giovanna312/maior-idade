@@ -1,0 +1,42 @@
+.css{
+    font-family: "Segoe UI", Arial, sans-serif;
+    margin: 0;
+    height: 100vh;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+    background: rgb(207, 210, 230);
+}
+
+h1{
+    color: #1f164e;
+    margin-bottom: 20px;
+    text-shadow: 1px 1px 3px rgba(3, 3, 3, 0.1);
+}
+
+input{
+    padding: 6px;
+    width: 150px;
+    margin-bottom: 10px;
+}
+
+button{
+    padding: 8px 14px;
+    border: none;
+    background-color: #a4b4d3;
+    color: rgb(22, 0, 0);
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+button:hover{
+    background-color: #6983b8;
+}
+
+p{
+    margin-top: 20px;
+    font-size: 18px;
+}

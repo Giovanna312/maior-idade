@@ -1,1 +1,10 @@
-<p>maior-idade works!</p>
+<div class="css">
+  <h1>Você é maior de idade?</h1>
+
+  <input type="number" [(ngModel)]="idade" placeholder="Idade(Ex: 18)">
+  <button (click)="CalcularIdade()">Calcular</button>
+
+  <div *ngIf="resultado">
+    <p><strong>{{ resultado }}</strong></p>
+  </div>
+</div>
